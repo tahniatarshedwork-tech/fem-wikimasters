@@ -1,7 +1,9 @@
 import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
 import * as schema from "@/db/schema";
-import "dotenv/config";
+//import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: ".env.local" });
 
 // Handle missing DATABASE_URL gracefully for testing scenarios
 const getDatabaseUrl = () => {

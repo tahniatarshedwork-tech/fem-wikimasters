@@ -21,6 +21,7 @@ interface ViewerArticle {
 interface WikiArticleViewerProps {
   article: ViewerArticle;
   canEdit?: boolean;
+  canDelete?:boolean;
 }
 
 export default function WikiArticleViewer({
