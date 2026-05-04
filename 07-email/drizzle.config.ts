@@ -1,4 +1,6 @@
-import "dotenv/config";
+// import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: ".env.local" });
 import assert from "node:assert";
 import { defineConfig } from "drizzle-kit";
 

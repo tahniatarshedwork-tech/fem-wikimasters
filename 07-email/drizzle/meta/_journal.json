@@ -8,6 +8,13 @@
       "when": 1766017839543,
       "tag": "0000_chief_doorman",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1777809790043,
+      "tag": "0001_groovy_tinkerer",
+      "breakpoints": true
     }
   ]
 }
